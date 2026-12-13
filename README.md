@@ -1,25 +1,21 @@
-<!-- gully-header:start -->
-<p align="center">
-  <a href="https://gullyid.xyz">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/gullyid-lockup-on-dark.svg">
-      <img alt="Gully ID" src=".github/assets/gullyid-lockup-on-light.svg" width="260">
-    </picture>
-  </a>
-</p>
-
-<p align="center"><b>Gully ID: sign in with Gully. Passkeys, wallets and reputation.</b></p>
-
-<p align="center">SimpleWebAuthn, the passkey libraries used by Gully ID.</p>
+<!-- gully-header:start (generated: gully-labs/.github brand/readme, do not edit by hand) -->
+<a href="https://gullyid.xyz">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/SimpleWebAuthn-dark-narrow.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/SimpleWebAuthn-light-narrow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/SimpleWebAuthn-dark.svg">
+    <img alt="Gully ID: SimpleWebAuthn. Passkeys for Gully ID. SimpleWebAuthn, the passkey libraries used by Gully ID." src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/SimpleWebAuthn-light.svg" width="100%">
+  </picture>
+</a>
 
 <p align="center">
-  <a href="https://gullyid.xyz"><img src="https://img.shields.io/badge/gullyid.xyz-00D2FF?style=for-the-badge&labelColor=06050D&logo=googlechrome&logoColor=06050D" alt="Website"></a>
-  <a href="https://docs.gullyid.xyz"><img src="https://img.shields.io/badge/Docs-0B0A16?style=for-the-badge&labelColor=06050D&logo=readthedocs&logoColor=00D2FF" alt="Docs"></a>
-  <a href="https://discord.com/invite/tY2ErsNNBp"><img src="https://img.shields.io/badge/Discord-0B0A16?style=for-the-badge&labelColor=06050D&logo=discord&logoColor=5865F2" alt="Discord"></a>
-  <a href="https://x.com/Gully_Labs"><img src="https://img.shields.io/badge/@Gully__Labs-0B0A16?style=for-the-badge&labelColor=06050D&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://gullyid.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/id/site-dark.svg"><img alt="Website: gullyid.xyz" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/id/site-light.svg" height="40"></picture></a>
+  <a href="https://gullyid.xyz/developers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/id/docs-dark.svg"><img alt="Gully ID developer docs" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/id/docs-light.svg" height="40"></picture></a>
+  <a href="https://t.me/GullyIDBot"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/id/bot-dark.svg"><img alt="Gully ID bot on Telegram" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/id/bot-light.svg" height="40"></picture></a>
+  <a href="https://github.com/gully-labs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/id/github-dark.svg"><img alt="Gully Labs on GitHub" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/id/github-light.svg" height="40"></picture></a>
 </p>
 
-<p align="center"><sub>A Gully ID fork of <a href="https://github.com/MasterKale/SimpleWebAuthn">MasterKale/SimpleWebAuthn</a>, maintained by <a href="https://gullylabs.xyz">Gully Labs</a>. It is used under its MIT licence; the upstream LICENSE, copyright and attribution notices are kept unchanged. The upstream README follows below as published. Not affiliated with or endorsed by MasterKale.</sub></p>
+<p align="center"><sub>A Gully ID fork of <a href="https://github.com/MasterKale/SimpleWebAuthn">MasterKale/SimpleWebAuthn</a>, maintained by <a href="https://gullylabs.xyz">Gully Labs</a>. Used under its MIT licence; the upstream LICENSE, copyright and attribution notices are kept unchanged. The upstream README follows below as published. Not affiliated with or endorsed by MasterKale.</sub></p>
 
 ---
 <!-- gully-header:end -->
